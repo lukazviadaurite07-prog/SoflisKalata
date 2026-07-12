@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %} register {% endblock %}
+
+{% block content %}
+<div class="row">
+    <form  class="col-6 offset-3 my-3" method = "post">
+        {{ form.hidden_tag() }}
+        <div class="row mt-2">
+            {{ form.username(class="form-control" , placeholder="შეიყვანე იუზერნეიმი" ) }}
+        </div>
+        <div class="row mt-2">
+            {{ form.password(class="form-control" , placeholder="შეიყვანეთ პაროლი" ) }}
+        </div>
+        <div class="row mt-2">
+            {{ form.repeat_password(class="form-control" , placeholder=form.repeat_password.label.text ) }}
+        </div>
+        <div class="row mt-2">
+            {{ form.submit(class="btn btn-primary") }}
+        </div>
+    </form>
+</div>
+
+
+{% endblock %}
